@@ -1,0 +1,5 @@
+{
+  "name": "Firebase Migration App",
+  "description": "An application being migrated from a local Firebase project to AI Studio.",
+  "requestFramePermissions": []
+}
